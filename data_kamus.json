@@ -1,0 +1,140 @@
+{
+  "bedendang": {
+    "sebutan": "[bə.dən.daŋ]",
+    "kelas_kata": "Kata Kerja",
+    "definisi": [
+      "Perbuatan menyanyikan lagu tradisional secara berirama semasa majlis kampung",
+      "Nyanyian untuk bersuka-suka atau menghiburkan hati"
+    ],
+    "contoh": [
+      "Dio tu bedendang lagu Nogori sampai tonga malam maso majlis adat.",
+      "Anak-anak tu bedendang riang sambil main di halaman rumah."
+    ],
+    "etimologi": "Daripada kata Melayu lama 'dendang'",
+    "sinonim": "menyanyi"
+  },
+
+  "berendoi": {
+    "sebutan": "[bə.rən.do.i]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Adat naik buaian bagi bayi yang baru lahir",
+      "Nyanyian berkumpulan semasa majlis kelahiran",
+      "Seni persembahan semasa upacara cukur jambul"
+    ],
+    "contoh": [
+      "Keluargo tu buat berendoi untuak anak sulung dio.",
+      "Orang kampuang tu tengah berendoi yo."
+    ],
+    "etimologi": "Daripada perkataan Melayu 'endoi'",
+    "sinonim": "adat kelahiran"
+  },
+
+  "berokek": {
+    "sebutan": "[bə.ro.kɛʔ]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Pemberian hadiah kepada individu yang berkhidmat mengikut adat",
+      "Pemberian kepada ketua adat dalam bentuk makanan"
+    ],
+    "contoh": [
+      "Orang kampuang bagi berokek ko bidan tuo."
+    ],
+    "etimologi": "Daripada kata dasar 'okek' bermaksud pemberian",
+    "sinonim": "hadiah adat"
+  },
+
+  "bujam": {
+    "sebutan": "[bu.dʒam]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Sumpit daripada mengkuang yang dibalut kain",
+      "Bakul sirih berbalut benang emas"
+    ],
+    "contoh": [
+      "Dio bawak bujam maso majlis adat."
+    ],
+    "etimologi": "Istilah masyarakat Minangkabau Negeri Sembilan",
+    "sinonim": "bakul sirih"
+  },
+
+  "epok": {
+    "sebutan": "[ɛ.poʔ]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Bekas sirih yang dianyam dan dihias"
+    ],
+    "contoh": [
+      "Mak Andak simpan sirih dalam epok pusako nenek."
+    ],
+    "etimologi": "Istilah Melayu lama",
+    "sinonim": "tepak sirih"
+  },
+
+  "mangkeh": {
+    "sebutan": "[maŋ.kɛh]",
+    "kelas_kata": "Kata Kerja",
+    "definisi": [
+      "Perbuatan menginaikan pengantin",
+      "Istiadat mencukur rambut bayi"
+    ],
+    "contoh": [
+      "Makcik Senoh tonga mangkeh pengantin."
+    ],
+    "etimologi": "Daripada kata 'inai' dengan pengaruh dialek",
+    "sinonim": "menginaikan"
+  },
+
+  "mogang": {
+    "sebutan": "[mo.gaŋ]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Upacara adat menandakan kedatangan bulan Ramadan"
+    ],
+    "contoh": [
+      "Esok nak buat mogang, semua orang kampuang keno mai."
+    ],
+    "etimologi": "Pengaruh adat Minangkabau",
+    "sinonim": "kenduri sambut puasa"
+  },
+
+  "monti": {
+    "sebutan": "[mon.ti]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Wakil pihak lelaki untuk merisik calon pengantin"
+    ],
+    "contoh": [
+      "Monti tu doh balik, dio kato kelurgo pompuan setuju."
+    ],
+    "etimologi": "Istilah tempatan adat perkahwinan",
+    "sinonim": "utusan"
+  },
+
+  "panco": {
+    "sebutan": "[pan.tʃo]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Bunga telur berisi pulut",
+      "Bekas pulut dan bunga telur bersaiz besar"
+    ],
+    "contoh": [
+      "Mak tok buat panco maso majlis cukur jambul."
+    ],
+    "etimologi": "Istilah adat tempatan",
+    "sinonim": "dulang hantaran"
+  },
+
+  "semerit": {
+    "sebutan": "[sə.mə.rit]",
+    "kelas_kata": "Kata Nama",
+    "definisi": [
+      "Bunga telur yang diberikan kepada tetamu perkahwinan"
+    ],
+    "contoh": [
+      "Cantik bonar semerit maso kenduri kawin."
+    ],
+    "etimologi": "Pengaruh Minangkabau",
+    "sinonim": "bunga telur"
+  }
+}
